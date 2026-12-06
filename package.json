@@ -48,7 +48,7 @@
     "cpy-cli": "^7.0.0",
     "hugo-extended": "0.170.0",
     "husky": "^9.1.7",
-    "mermaid": "^12.4.0",
+    "mermaid": "^12.4.1",
     "rimraf": "^6.1.4",
     "semantic-release": "^26.0.1"
   },
