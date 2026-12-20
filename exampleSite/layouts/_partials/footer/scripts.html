@@ -3,7 +3,6 @@
 {{- $match := .match | default "js/**.js" -}}
 {{- $filename := .filename | default "js/main.bundle.js" -}}
 {{- $template := .template | default false -}}
-{{- if $template }}{{ $match = "js/modules/**.mjs" }}{{ end -}}
 {{- $type := .type -}}
 
 {{- warnf "Processing js pattern: %s" $match -}}
