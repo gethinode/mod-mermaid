@@ -4,7 +4,7 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
 
-execFileSync('pnpm', ['build'], { stdio: 'inherit' });
+execFileSync('pnpm', ['build'], { stdio: 'inherit', shell: process.platform === 'win32' });
 
 function listFiles(directory) {
   return readdirSync(directory, { recursive: true })
