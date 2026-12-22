@@ -5,10 +5,10 @@
     max = ""
   [[module.mounts]]
     source = "dist/mermaid.esm.min.mjs"
-    target = "static/js/mermaid/mermaid.esm.min.mjs"
+    target = "assets/js/mermaid/mermaid.esm.min.mjs"
   [[module.mounts]]
     source = "dist/chunks/mermaid.esm.min"
-    target = "static/js/mermaid/chunks/mermaid.esm.min"
+    target = "assets/js/mermaid/chunks/mermaid.esm.min"
   [[module.mounts]]
     source = 'assets'
     target = 'assets'

@@ -19,5 +19,5 @@
 </body>
 {{- partial "assets/symbols.html" . -}}
 {{- partial "footer/scripts.html" (dict "page" .) -}}
-{{- partial "footer/scripts.html" (dict "page" . "match" "js/**.mjs" "type" "module" "template" true "filename" "js/mermaid.bundle.js") -}}
+{{- partial "footer/scripts.html" (dict "page" . "match" "js/modules/**.mjs" "type" "module" "template" true "filename" "js/mermaid.bundle.js") -}}
 </html>
